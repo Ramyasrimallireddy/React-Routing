@@ -1,0 +1,15 @@
+h1{
+    color:blue;
+}
+nav{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    font-size: 20px;
+    background-color: black;
+    padding: 15px;
+}
+.nav-item{
+    text-decoration: none;
+    color: white;
+}
