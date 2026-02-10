@@ -7,6 +7,7 @@ import { Route, Routes } from "react-router-dom";
 function App(){
   return(
     <>
+    <h1>hello routing</h1>
       <Navbar />
       <Routes>
         <Route path="/Home" element={<Home />} />
